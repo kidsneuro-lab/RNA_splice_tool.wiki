@@ -40,10 +40,15 @@ cortar(
   output_dir = "path/to/output/directory"
 )
 ```
+# Panel Mode
 
-## Output
+# Research Mode
 
-The default mode generates a report of relative splicing event frequency for each BAM file. The output is an excel file which contains:
+
+# Output
+
+## Excel Report
+Default mode and panel mode both generate a report of relative splicing event frequency for each BAM file + gene combination. The report is an excel file which contains the following information:
 * assembly: `hg38` or `hg19`
 * proband: The sampleID for the sample
 * seqnames: The chromosome name
@@ -80,5 +85,5 @@ For example:
 |hg38|testsample_1|chr6|31862192|31862617|426|-|NEU1|intron 1 retention|canonical| | |-1.38%|18.46%|19.84%|2.60%|3|420|525.8333333|FALSE|FALSE|FALSE|1|IR|
 |hg38|testsample_1|chr6|31862192|31862617|426|-|NEU1|canonical exon 1-2 splicing|canonical|TRUE| |1.38%|81.54%|80.16%|2.60%|3|1855|2057.666667|FALSE|FALSE|FALSE|1|SJ|
 
-
+## Splicing Visualisation
 
