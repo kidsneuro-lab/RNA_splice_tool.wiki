@@ -10,7 +10,7 @@ The process includes:
 
 ## Usage
 The input for default mode is a samplefile, a tab-separated text file containing six columns and a row for each sample (as shown below):
-* sampleID: A unique identifier for the sample
+* sampleID: A unique identifier for the sample (alphanumeric symbols and underscores only)
 * familyID: A unique identifier for related samples that should be analyzed together
 * sampletype: Whether analysis and report is desired for this sample ("test" or "")
 * genes: Gene symbol for gene under investigation (can be blank for panel/research mode)
